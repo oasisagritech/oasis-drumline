@@ -31,4 +31,6 @@ Concept. The lab works with simulated ants; their behaviour is a toy model for t
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+- Software: MIT, see [LICENSE](LICENSE).
+- Hardware design (the probe clip CAD and parts list in [kit/](kit/)): CERN Open Hardware Licence Version 2, Permissive (CERN-OHL-P-2.0), see [LICENSE-HARDWARE.txt](LICENSE-HARDWARE.txt).
+- Documentation (this README and the other written guides, protocols and data sheets): Creative Commons Attribution 4.0 (CC BY 4.0), see [LICENSE-DOCS.txt](LICENSE-DOCS.txt).
