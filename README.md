@@ -12,6 +12,7 @@ Live page: https://oasisagritech.org/products/drumline/
 | --- | --- |
 | `index.html`, `css/`, `js/` | Drumline Lab: simulated sender and receiver bridges, live trace, alarm-drumming detector, recorder, replay, blinded trials, microphone / piezo input, WAV and CSV export |
 | `tests/` | 7 detector tests (`node --test tests/`), no hardware needed |
+| `sim/` | Virtual wood strip: a ringing strip can hide real drumming ([findings](sim/README.md)) |
 | `kit/` | Parts list (`BOM.csv`), build manual, field protocols, printable probe clip (`probe-clip.scad`) |
 | `docs/` | Design and implementation plan |
 | `website/` | Product page for oasisagritech.org and the `oasis-drumline` Cloudflare Worker that serves it |

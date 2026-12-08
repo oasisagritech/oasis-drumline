@@ -1,0 +1,41 @@
+{
+  "note": "Two-mode strip model through the unchanged Detector.",
+  "preset": {
+    "threshold": 0.25,
+    "minGapMs": 15,
+    "maxGapMs": 80,
+    "minPulses": 4
+  },
+  "rows": [
+    {
+      "tauMs": 5,
+      "trials": 300,
+      "singleTapAlarmPct": 0,
+      "drummingFoundPct": 98.7
+    },
+    {
+      "tauMs": 10,
+      "trials": 300,
+      "singleTapAlarmPct": 0,
+      "drummingFoundPct": 100
+    },
+    {
+      "tauMs": 20,
+      "trials": 300,
+      "singleTapAlarmPct": 0,
+      "drummingFoundPct": 100
+    },
+    {
+      "tauMs": 40,
+      "trials": 300,
+      "singleTapAlarmPct": 0,
+      "drummingFoundPct": 83.3
+    },
+    {
+      "tauMs": 80,
+      "trials": 300,
+      "singleTapAlarmPct": 2.3,
+      "drummingFoundPct": 52
+    }
+  ]
+}
