@@ -7,7 +7,7 @@
       "subject": "Livestock group surveillance",
       "stage": "Software bench · hardware kit ready",
       "stageColor": "#f6a43a",
-      "summary": "A barn-mounted node pairs a thermal camera with a depth camera and flags a pen only when heat and behaviour change together for 45 unbroken minutes. A veterinarian reviews every advisory.",
+      "summary": "A barn-mounted node pairs a thermal camera with a depth camera and flags a pen only when heat and behaviour change together for 45 minutes. A veterinarian reviews every advisory.",
       "url": "/products/ptadsp/",
       "visual": "thermal",
       "facts": { "Field node": "$4,450–8,350", "Software test bench": "$220–275" }
