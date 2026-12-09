@@ -12,7 +12,7 @@ const DRUMLINE = {
   stage: "Concept · software lab working",
   stageColor: "#7b3fe4",
   summary:
-    "A contact pickup hears vibration travelling through wood. First it listens to carpenter ants raising the alarm and replays it to other ants to check the translation; next it listens for red palm weevil larvae feeding inside date palms.",
+    "A contact pickup hears vibration travelling through wood. First it records carpenter-ant alarm vibrations and plays them back to test whether the recorded signal triggers the same response; next it listens for red palm weevil larvae feeding inside date palms.",
   url: "/products/drumline/",
   visual: "vibration",
   domain: "insects",

@@ -7,7 +7,7 @@
       "subject": "Livestock group surveillance",
       "stage": "Software bench · hardware kit ready",
       "stageColor": "#f6a43a",
-      "summary": "A barn-mounted node pairs a thermal camera with a depth camera and flags a pen only when heat and behaviour change together for 45 minutes. A veterinarian reviews every advisory.",
+      "summary": "A barn-mounted node pairs a thermal camera with a depth camera and flags a pen only when heat and behaviour change together for 45 minutes. Designed so that every advisory goes to a veterinarian for review; it does not diagnose.",
       "url": "/products/ptadsp/",
       "visual": "thermal",
       "facts": { "Field node": "$4,450–8,350", "Software test bench": "$220–275" }
@@ -40,7 +40,7 @@
       "subject": "Insect vibration listening",
       "stage": "Concept · software lab working",
       "stageColor": "#7b3fe4",
-      "summary": "A contact pickup hears vibration travelling through wood. First it listens to carpenter ants raising the alarm and replays it to other ants to check the translation; next it listens for red palm weevil larvae feeding inside date palms.",
+      "summary": "A contact pickup hears vibration travelling through wood. First it records carpenter-ant alarm vibrations and plays them back to test whether the recorded signal triggers the same response; next it listens for red palm weevil larvae feeding inside date palms.",
       "url": "/products/drumline/",
       "visual": "vibration",
       "facts": { "Ant bench kit": "$245–480", "Palm probe kit": "$245–460 + sensor" }
