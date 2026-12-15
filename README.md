@@ -1,6 +1,6 @@
 # Drumline — ants are talking
 
-**Software prototype (TRL 3)** · Vibration detector. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+**Concept (TRL 2)** · Vibration detector: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
 **First question** Can a contact pickup on a wooden strip detect video-confirmed carpenter-ant alarm drumming, and does replaying it change what other ants do, compared with matched artificial taps and silence?
 
@@ -25,7 +25,7 @@ Open `index.html` in Chrome or Edge, or serve the folder with `python -m http.se
 
 ## Status and limits
 
-The lab works with simulated ants; their behaviour is a toy model for testing the instrument, not data about real ants. Detector settings are placeholders until tuned on video-confirmed recordings and tested on held-out sessions. Microphone mode has not been tested on hardware. A palm rating will mean activity that warrants inspection, not a diagnosis.
+Concept. The lab works with simulated ants; their behaviour is a toy model for testing the instrument, not data about real ants. Detector settings are placeholders until tuned on video-confirmed recordings and tested on held-out sessions. Microphone mode has not been tested on hardware. A palm rating will mean activity that warrants inspection, not a diagnosis.
 
 ## Website deployment
 

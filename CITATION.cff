@@ -3,9 +3,10 @@ cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
 title: 'Drumline: vibration listening for hidden insect pests and ant alarm drumming'
-abstract: Drumline software prototype for vibration detector. The existing detector ran 300 trials per
-  ringing condition. Recovery fell from 100% at 10 ms to 52% at 80 ms. The long-ring condition exposed
-  false alarms. Physical calibration and field validation are pending.
+abstract: A vibration-listening lab, detector, build kit and field protocols for hidden insect pests such
+  as red palm weevil larvae inside date palm trunks, and for ant alarm drumming. It is a concept; detections
+  have not yet been compared with dissected trees.
+  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.
 authors:
 - given-names: Hicham
   family-names: Haddad
