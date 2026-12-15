@@ -10,69 +10,69 @@ const DRUMLINE = {
   id: "drumline",
   name: "Drumline",
   subject: "Insect vibration listening",
-  stage: "Concept · software lab working",
+  stage: "Concept Â· software lab working",
   stageColor: "#7b3fe4",
   summary:
     "A contact pickup hears vibration travelling through wood. First it records carpenter-ant alarm vibrations and plays them back to test whether the recorded signal triggers the same response; next it listens for red palm weevil larvae feeding inside date palms.",
   url: "/products/drumline/",
   visual: "vibration",
   domain: "insects",
-  readiness: "concept",
-  facts: { "Est. BOM cost (USD)": "$245–480 ant bench · $245–460 + sensor palm probe", "Core hardware / setup": "Contact vibration pickup" },
+  readiness: "prototype",
+  facts: { "Est. BOM cost (USD)": "$245â€“480 ant bench Â· $245â€“460 + sensor palm probe", "Core hardware / setup": "Contact vibration pickup" },
 };
 
 const WOOL_RIDGE = {
   id: "wool-ridge",
   name: "Wool Ridge",
   subject: "Wool planting strips for potatoes",
-  stage: "Prototype · bench test pending",
+  stage: "Prototype Â· bench test pending",
   stageColor: "#789764",
   summary: "Two sheep-wool strips are shaped for a drip-irrigated potato ridge. Grade the harvest and measure the water and labour to decide whether a strip earns its place.",
   url: "/products/wool-ridge/",
   visual: "woolRidge",
   domain: "crops",
   readiness: "prototype",
-  facts: { "Est. BOM cost (USD)": "Raw wool, no electronics · local quote needed", "Core hardware / setup": "None · 2 wool strip cut patterns" },
+  facts: { "Est. BOM cost (USD)": "Raw wool, no electronics Â· local quote needed", "Core hardware / setup": "None Â· 2 wool strip cut patterns" },
 };
 
 const KID_CALL = {
   id: "kid-call",
   name: "Kid Call",
   subject: "Newborn goat calls",
-  stage: "Prototype · field study pending",
+  stage: "Prototype Â· field study pending",
   stageColor: "#f6a43a",
   summary: "A phone compares a newborn goat's bleat with enrolled calls. A handler checks a candidate and follows an independently verified record to its dam. The listening lab uses synthetic tones.",
   url: "/products/kid-call/",
   visual: "kidCall",
   domain: "livestock",
   readiness: "prototype",
-  facts: { "Est. BOM cost (USD)": "$0 extra · uses a phone you own", "Core hardware / setup": "Phone only" },
+  facts: { "Est. BOM cost (USD)": "$0 extra Â· uses a phone you own", "Core hardware / setup": "Phone only" },
 };
 
 // Plant senses programme: six study kits served by the oasis-field-design Worker.
-const PLANT_STAGE = "Concept · software tested on synthetic data";
+const PLANT_STAGE = "Concept Â· software tested on synthetic data";
 const plant = (id, name, subject, summary, setup) => ({
   id, name, subject, stage: PLANT_STAGE, stageColor: "#5fd4cf", summary,
-  url: `/products/${id}/`, visual: "plantSense", domain: "crops", readiness: "concept",
+  url: `/products/${id}/`, visual: "plantSense", domain: "crops", readiness: "prototype",
   facts: { "Est. BOM cost (USD)": "Not priced yet", "Core hardware / setup": setup },
 });
 const PLANT_SENSES = [
-  plant("canopy-spectrum", "Canopy Spectrum", "Plant senses · light",
+  plant("canopy-spectrum", "Canopy Spectrum", "Plant senses Â· light",
     "A small spectral head sits level with a tagged tomato internode. Its red and far-red readings, paired with a ruler measurement, show whether crowding changes the light at stem height before seedlings stretch.",
     "Red/far-red sensor head and ruler"),
-  plant("leaf-headspace", "Leaf Headspace", "Plant senses · smell",
+  plant("leaf-headspace", "Leaf Headspace", "Plant senses Â· smell",
     "A reusable chamber draws air past a gas sensor to test whether it can tell a freshly clipped tomato leaflet from a handled, intact one, with a blank and a recovery check in every session.",
     "Glass chamber and gas sensor"),
-  plant("tray-brush", "Tray Brush", "Plant senses · touch",
+  plant("tray-brush", "Tray Brush", "Plant senses Â· touch",
     "A height-adjustable bar brushes a tomato plug tray a counted number of times. A ruler and a damage tally show whether stretched plugs get shorter without raising the share the nursery must discard.",
     "Hand bar on rails, no electronics"),
-  plant("leaf-vibration", "Leaf Vibration", "Plant senses · vibration",
+  plant("leaf-vibration", "Leaf Vibration", "Plant senses Â· vibration",
     "A contact actuator plays a recording into a leaf while a reference measurement checks how much vibration actually arrives, so plant responses to different patterns can be compared fairly.",
     "Contact actuator and pickup"),
-  plant("shoot-angle", "Shoot Angle", "Plant senses · gravity",
+  plant("shoot-angle", "Shoot Angle", "Plant senses Â· gravity",
     "A fixed side-view camera and a plumb line measure a wheat seedling turning upright after its tray is tilted, checked against a physical angle jig and a second reader.",
     "Phone or USB camera on a stand"),
-  plant("drought-history", "Drought History", "Plant senses · memory",
+  plant("drought-history", "Drought History", "Plant senses Â· memory",
     "A balance and labelled pots follow wheat through an early dry spell, rewatering and a later drought, to see whether the first spell changes the later response and what it costs.",
     "Balance and labelled pots"),
 ];

@@ -1,0 +1,109 @@
+$ node --test --test-reporter=tap tests/dsp.test.js sim/strip-mc.test.js
+
+TAP version 13
+# Subtest: on a strip that stops ringing quickly, taps never alarm and drumming always does
+ok 1 - on a strip that stops ringing quickly, taps never alarm and drumming always does
+  ---
+  duration_ms: 290.1528
+  type: 'test'
+  ...
+# Subtest: on a strip that rings for 80 ms, the drum taps run together and drumming is often missed
+ok 2 - on a strip that rings for 80 ms, the drum taps run together and drumming is often missed
+  ---
+  duration_ms: 557.5219
+  type: 'test'
+  ...
+# Subtest: six taps on a ringing strip give fewer than four pulses
+ok 3 - six taps on a ringing strip give fewer than four pulses
+  ---
+  duration_ms: 4.5749
+  type: 'test'
+  ...
+# Subtest: a drumming burst in noise is detected as one burst
+ok 4 - a drumming burst in noise is detected as one burst
+  ---
+  duration_ms: 11.5432
+  type: 'test'
+  ...
+# Subtest: noise plus isolated footstep taps gives no burst
+ok 5 - noise plus isolated footstep taps gives no burst
+  ---
+  duration_ms: 7.3009
+  type: 'test'
+  ...
+# Subtest: two bursts 500 ms apart are reported separately
+ok 6 - two bursts 500 ms apart are reported separately
+  ---
+  duration_ms: 4.518
+  type: 'test'
+  ...
+# Subtest: slow taps (200 ms apart) are not drumming
+ok 7 - slow taps (200 ms apart) are not drumming
+  ---
+  duration_ms: 3.9373
+  type: 'test'
+  ...
+# Subtest: WAV encoding has a valid header and size
+ok 8 - WAV encoding has a valid header and size
+  ---
+  duration_ms: 0.4069
+  type: 'test'
+  ...
+# Subtest: CSV with no rows is just the header
+ok 9 - CSV with no rows is just the header
+  ---
+  duration_ms: 0.3106
+  type: 'test'
+  ...
+# Subtest: streaming detector finds the same burst in 256-sample chunks
+ok 10 - streaming detector finds the same burst in 256-sample chunks
+  ---
+  duration_ms: 5.6051
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1034.95
+
+$ node -e console.log(JSON.stringify(require('./sim/strip_mc.js').study(),null,2))
+
+[
+  {
+    "tauMs": 5,
+    "trials": 300,
+    "singleTapAlarmPct": 0,
+    "drummingFoundPct": 98.7
+  },
+  {
+    "tauMs": 10,
+    "trials": 300,
+    "singleTapAlarmPct": 0,
+    "drummingFoundPct": 100
+  },
+  {
+    "tauMs": 20,
+    "trials": 300,
+    "singleTapAlarmPct": 0,
+    "drummingFoundPct": 100
+  },
+  {
+    "tauMs": 40,
+    "trials": 300,
+    "singleTapAlarmPct": 0,
+    "drummingFoundPct": 83.3
+  },
+  {
+    "tauMs": 80,
+    "trials": 300,
+    "singleTapAlarmPct": 2.3,
+    "drummingFoundPct": 52
+  }
+]
+
+Result: 10 passed

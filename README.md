@@ -1,5 +1,7 @@
 # Drumline — ants are talking
 
+**Software prototype (TRL 3)** · Vibration detector. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+
 **First question** Can a contact pickup on a wooden strip detect video-confirmed carpenter-ant alarm drumming, and does replaying it change what other ants do, compared with matched artificial taps and silence?
 
 Drumline listens to vibration travelling through a solid. Its first job is ant communication: carpenter ants drum on wood when disturbed, and nestmates that only hear a recording freeze or run ([Renyard and Gries](https://pmc.ncbi.nlm.nih.gov/articles/PMC11824887/)). The same pulse-train detector is the base for finding insect pests hidden inside plants and timber. The first pest target is red palm weevil larvae in date palms, where field work rated trees by their rate of larval sound bursts ([Mankin et al. 2016](https://www.ars.usda.gov/ARSUserFiles/3559/publications/redpalmweevil16jee.pdf)).
@@ -23,7 +25,7 @@ Open `index.html` in Chrome or Edge, or serve the folder with `python -m http.se
 
 ## Status and limits
 
-Concept. The lab works with simulated ants; their behaviour is a toy model for testing the instrument, not data about real ants. Detector settings are placeholders until tuned on video-confirmed recordings and tested on held-out sessions. Microphone mode has not been tested on hardware. A palm rating will mean activity that warrants inspection, not a diagnosis.
+The lab works with simulated ants; their behaviour is a toy model for testing the instrument, not data about real ants. Detector settings are placeholders until tuned on video-confirmed recordings and tested on held-out sessions. Microphone mode has not been tested on hardware. A palm rating will mean activity that warrants inspection, not a diagnosis.
 
 ## Website deployment
 
