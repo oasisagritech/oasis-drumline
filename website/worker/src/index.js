@@ -16,6 +16,7 @@ const DRUMLINE = {
     "A contact pickup hears vibration travelling through wood. First it records carpenter-ant alarm vibrations and plays them back to test whether the recorded signal triggers the same response; next it listens for red palm weevil larvae feeding inside date palms.",
   url: "/products/drumline/",
   visual: "vibration",
+  render: "/assets/img/cards/drumline.webp",
   domain: "insects",
   readiness: "concept",
   facts: { "Est. BOM cost (USD)": "$245–480 ant bench · $245–460 + sensor palm probe", "Core hardware / setup": "Contact vibration pickup" },
@@ -44,6 +45,7 @@ const KID_CALL = {
   summary: "A phone compares a newborn goat's bleat with enrolled calls. A handler checks a candidate and follows an independently verified record to its dam. The listening lab uses synthetic tones.",
   url: "/products/kid-call/",
   visual: "kidCall",
+  render: "/assets/img/cards/kid-call.webp",
   domain: "livestock",
   readiness: "prototype",
   facts: { "Est. BOM cost (USD)": "$0 extra · uses a phone you own", "Core hardware / setup": "Phone only" },
@@ -53,7 +55,7 @@ const KID_CALL = {
 const PLANT_STAGE = "Concept · software tested on synthetic data";
 const plant = (id, name, subject, summary, setup) => ({
   id, name, subject, stage: PLANT_STAGE, stageColor: "#5fd4cf", summary,
-  url: `/products/${id}/`, visual: "plantSense", domain: "crops", readiness: "concept",
+  url: `/products/${id}/`, visual: "plantSense", render: `/assets/img/cards/${id}.webp`, domain: "crops", readiness: "concept",
   facts: { "Est. BOM cost (USD)": "Not priced yet", "Core hardware / setup": setup },
 });
 const PLANT_SENSES = [
