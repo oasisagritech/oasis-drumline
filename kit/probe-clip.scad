@@ -24,6 +24,7 @@ outer_h = inner_h + 2 * wall;
 depth   = piezo_diameter + 2 * wall;
 
 $fn = 64;
+part = "all";
 
 module clip_body() {
   difference() {
@@ -44,5 +45,6 @@ module pressure_plate() {
   translate([outer_w + 6, 0, 0]) cylinder(d = piezo_diameter - 1, h = 1.2);
 }
 
-clip_body();
-pressure_plate();
+// part: "all" (default, what stl/probe-clip.stl holds), "clip" or "plate"
+if (part != "plate") clip_body();
+if (part != "clip") pressure_plate();
