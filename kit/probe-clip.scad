@@ -24,10 +24,15 @@ outer_h = inner_h + 2 * wall;
 depth   = piezo_diameter + 2 * wall;
 
 $fn = 64;
+part = "all";
+
+// revision 3 helper: rounded rectangle, corner at the origin; solid even when r is half a side
+module rr2d(w, d, r) { hull() for (x = [r, w - r], y = [r, d - r]) translate([x, y]) circle(r = r); }
 
 module clip_body() {
   difference() {
-    cube([outer_w, depth, outer_h]);
+    // revision 3: 2 mm rounded corners seen from the end; prints best standing on one end (no bridging)
+    translate([0, depth, 0]) rotate([90, 0, 0]) linear_extrude(height = depth) rr2d(outer_w, outer_h, 2);
     // slot for strip + piezo, open on both ends along the strip
     translate([wall, -1, wall]) cube([inner_w, depth + 2, inner_h]);
     // screw hole through the bottom, centred under the piezo
@@ -36,6 +41,13 @@ module clip_body() {
     translate([outer_w / 2, depth / 2, -0.01]) cylinder(d = nut_w / cos(30), h = nut_h, $fn = 6);
     // cable exit for the piezo leads
     translate([outer_w - wall - 1, depth / 2 - 2, wall]) cube([wall + 2, 4, 3]);
+    // revision 3: arched windows in the side walls, clear of the cable exit
+    for (y = [[4.6, 10.5], [depth - 12.5, depth - 6.5]])
+      translate([-1, 0, wall + 0.6]) rotate([90, 0, 90]) linear_extrude(height = outer_w + 2)
+        hull() {   // pointed at the upper end when printed on end: no flat ceiling
+          for (yy = y) translate([yy, (inner_h - 1.2) / 2]) circle(d = inner_h - 1.2);
+          translate([y[1] + (inner_h - 1.2) * 0.75, (inner_h - 1.2) / 2]) circle(d = 0.2);
+        }
   }
 }
 
@@ -44,5 +56,6 @@ module pressure_plate() {
   translate([outer_w + 6, 0, 0]) cylinder(d = piezo_diameter - 1, h = 1.2);
 }
 
-clip_body();
-pressure_plate();
+// part: "all" (default, what stl/probe-clip.stl holds), "clip" or "plate"
+if (part != "plate") clip_body();
+if (part != "clip") pressure_plate();
