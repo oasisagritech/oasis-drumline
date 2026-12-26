@@ -31,6 +31,12 @@ Concept. The lab works with simulated ants; their behaviour is a toy model for t
 
 `website/worker/` is a small Cloudflare Worker on routes in front of the main site. It serves `/products/drumline/*` and adds Drumline to `/data/products.json` and `/assets/js/home.js` on the fly. To deploy, copy `website/products/drumline` into `website/worker/public/products/`, then run `npx wrangler deploy` in `website/worker`. Roll back by deleting the Worker's routes; the main site Worker is not modified.
 
+## Cite
+
+Haddad H. (2026). Drumline v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847329
+
+This DOI always resolves to the latest archived version.
+
 ## License
 
 - Software: MIT, see [LICENSE](LICENSE).

@@ -1,20 +1,25 @@
 {
+  "product": "drumline",
   "files": [
     {
       "path": "BOM.csv",
-      "bytes": 3191
-    },
-    {
-      "path": "README.md",
-      "bytes": 4177
+      "bytes": 3191,
+      "sha256": "670fddc93211e4d3eed457b0274920a612502e65e836e6323e5991e32a94167f"
     },
     {
       "path": "field-protocol.md",
-      "bytes": 3752
+      "bytes": 3752,
+      "sha256": "ae4a6f0065754442f56d8daf1f902b679bd6fee68efd692ffc9de28183ece0b5"
     },
     {
       "path": "probe-clip.scad",
-      "bytes": 1835
+      "bytes": 1835,
+      "sha256": "20abe8b2faebc37f49f338037663a0508031e07a102acd5283ef7d8196820095"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4177,
+      "sha256": "b99e9415f8737f738d1462c9a20ee3c55a6704c1a11439497e99e77f630b3c71"
     }
   ]
 }
