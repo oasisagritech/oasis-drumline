@@ -2,6 +2,16 @@
 // with repeatable pressure from a captive M3 screw.
 // Print in PETG, 0.2 mm layers, 4 perimeters. Export to STL from OpenSCAD.
 
+// ---------- material profile: https://oasisagritech.org/designs/print-guide/ ----------
+// Starting values, not print-tested. Export mating parts with the same profile.
+material_profile = "PLA_BENCH";  // "PLA_BENCH" (geometry as drawn) | "PETG_FIELD" | "ASA_FIELD"
+shrink_comp = -1;                // added size in percent; -1 = profile value (ASA 0.3, others 0)
+fit_clearance = -1;              // added radial clearance in mm on sliding and snap fits; -1 = profile value
+mat_shrink = shrink_comp >= 0 ? shrink_comp : material_profile == "ASA_FIELD" ? 0.3 : 0;
+mat_fit = fit_clearance >= 0 ? fit_clearance : material_profile == "ASA_FIELD" ? 0.2 : material_profile == "PETG_FIELD" ? 0.1 : 0;
+assert(material_profile == "PLA_BENCH" || material_profile == "PETG_FIELD" || material_profile == "ASA_FIELD", "unknown material_profile");
+module mat_scale() { scale((1 + mat_shrink / 100) * [1, 1, 1]) children(); }
+
 /* [Strip] */
 strip_width     = 25;    // mm, width of the veneer strip or frame bar
 strip_thickness = 0.5;   // mm, veneer thickness (use frame thickness for the reference clip)
@@ -12,7 +22,7 @@ piezo_pad       = 3;     // mm, foam or felt pad thickness between screw plate a
 
 /* [Clip] */
 wall            = 3;     // mm
-gap_clearance   = 0.6;   // mm, extra room for the strip
+gap_clearance   = 0.6 + mat_fit;   // mm, extra room for the strip
 screw_d         = 3.3;   // mm, M3 clearance
 nut_w           = 5.7;   // mm, M3 nut across flats
 nut_h           = 2.6;   // mm
@@ -44,5 +54,5 @@ module pressure_plate() {
   translate([outer_w + 6, 0, 0]) cylinder(d = piezo_diameter - 1, h = 1.2);
 }
 
-clip_body();
-pressure_plate();
+mat_scale() clip_body();
+mat_scale() pressure_plate();

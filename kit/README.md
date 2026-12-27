@@ -67,3 +67,9 @@ Exports: recording `.wav`, event log `.csv`, trials `.csv`.
 ## 6. Licence
 
 Code under the MIT License. Hardware notes and documentation may be reused with attribution to Oasis Agritech.
+
+## Printing
+
+- Stage 1, bench and demo: PLA+, indoors only. It softens at about 55–60 °C: never outdoors or in a barn, and never left in a parked vehicle or closed trunk in a warm climate.
+- Stage 2, field trial, once the geometry is settled: ASA for sun and barns, or PETG for shade. Set `material_profile` to `ASA_FIELD` or `PETG_FIELD` and export again; the STL files are `PLA_BENCH`.
+- Guide: https://oasisagritech.org/designs/print-guide/
