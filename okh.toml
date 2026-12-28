@@ -1,0 +1,44 @@
+# SPDX-FileCopyrightText: 2026 Hicham Haddad (Oasis Agritech)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Open Know-How (OKH) manifest, format v2.4 from the Internet of Production Alliance
+# (https://github.com/iop-alliance/OpenKnowHow). It lists, in machine-readable form, where the
+# documentation that DIN SPEC 3105-1 and the OSHWA definition ask for lives in this repository,
+# so that open hardware search engines and reviewers can find it.
+
+okhv = "2.4"
+name = "Drumline"
+repo = "https://github.com/oasisagritech/oasis-drumline"
+version = "0.2.0"
+release = "https://doi.org/10.5281/zenodo.24847329"
+license = "MIT AND CERN-OHL-P-2.0 AND CC-BY-4.0"
+licensor = "Hicham Haddad (Oasis Agritech) <info@oasisagritech.org>"
+organization = "Oasis Agritech"
+function = "A contact pickup hears vibration travelling through wood. First it records carpenter-ant alarm vibrations and plays them back to test whether the recorded signal triggers the same response; next it listens for red palm weevil larvae feeding inside date palms. Research design at technology readiness level 2: not yet field-tested."
+documentation-language = "en"
+technology-readiness-level = "OTRL-2"
+documentation-readiness-level = "ODRL-2"
+publication = "https://doi.org/10.5281/zenodo.24847329"
+readme = "README.md"
+contribution-guide = ".github/CONTRIBUTING.md"
+bom = "kit/BOM.csv"
+manufacturing-instructions = "kit/README.md"
+source = ["kit/probe-clip.scad"]
+
+[[image]]
+location = "kit/preview.png"
+depicts = "Preview of the Drumline design"
+
+[[part]]
+name = "probe clip"
+tsdc = "3DP"
+source = "kit/probe-clip.scad"
+export = ["kit/stl/probe-clip.stl"]
+[part.outer-dimensions]
+width = 53.2
+depth = 46.0
+height = 11.3
+
+[[software]]
+release = "https://doi.org/10.5281/zenodo.24847329"
+installation-guide = "README.md"
