@@ -17,7 +17,7 @@ Live page: https://oasisagritech.org/products/drumline/
 | `sim/` | Virtual wood strip: a ringing strip can hide real drumming ([findings](sim/README.md)) |
 | `kit/` | Parts list (`BOM.csv`), build manual, field protocols, printable probe clip (`probe-clip.scad`) |
 | `docs/` | Design and implementation plan |
-| `website/` | Product page for oasisagritech.org and the `oasis-drumline` Cloudflare Worker that serves it |
+| `website/` | Product page source for oasisagritech.org (the live page is served by the main site) |
 
 ## Run the lab
 
@@ -27,13 +27,9 @@ Open `index.html` in Chrome or Edge, or serve the folder with `python -m http.se
 
 Concept. The lab works with simulated ants; their behaviour is a toy model for testing the instrument, not data about real ants. Detector settings are placeholders until tuned on video-confirmed recordings and tested on held-out sessions. Microphone mode has not been tested on hardware. A palm rating will mean activity that warrants inspection, not a diagnosis.
 
-## Website deployment
-
-`website/worker/` is a small Cloudflare Worker on routes in front of the main site. It serves `/products/drumline/*` and adds Drumline to `/data/products.json` and `/assets/js/home.js` on the fly. To deploy, copy `website/products/drumline` into `website/worker/public/products/`, then run `npx wrangler deploy` in `website/worker`. Roll back by deleting the Worker's routes; the main site Worker is not modified.
-
 ## Cite
 
-Haddad H. (2026). Drumline v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847329
+Haddad H. (2026). Drumline v0.3.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847329
 
 This DOI always resolves to the latest archived version.
 

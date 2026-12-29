@@ -2,7 +2,7 @@
 
 Vibration listening through wood: carpenter-ant alarm drumming first, then red palm weevil larvae in date palms. Browser lab (`index.html`, `js/`), detector tests (`node --test tests/`), kit (`kit/`).
 
-Live page: https://oasisagritech.org/products/drumline/, served by its own overlay Worker `oasis-drumline` (`website/worker`). It rewrites the main site's `products.json` and `home.js`; keep the string `const visuals = {` intact in the main site's `home.js`.
+Live page: https://oasisagritech.org/products/drumline/. It is built by the main site (`oasisagritech-site`). The old per-product Worker was removed on 26 December 2026, so there is nothing to deploy from this repository.
 
 Read `README.md` first.
 

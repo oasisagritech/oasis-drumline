@@ -5,14 +5,14 @@ type: software
 title: 'Drumline: vibration listening for hidden insect pests and ant alarm drumming'
 abstract: A vibration-listening lab, detector, build kit and field protocols for hidden insect pests such
   as red palm weevil larvae inside date palm trunks, and for ant alarm drumming. It is a concept; detections
-  have not yet been compared with dissected trees.
-  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.
+  have not yet been compared with dissected trees. Version 0.2.0 adds published software checks on synthetic
+  data (SOFTWARE-EVIDENCE.md); the stage is still concept.
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.2.0
+version: 0.3.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-drumline
 url: https://oasisagritech.org/products/drumline/
